@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # Traffic Accident Severity Prediction Using Machine Learning
 
@@ -101,3 +102,7 @@ The Indian datasets were analysed to generate:
 The project demonstrates the application of Machine Learning techniques to historical traffic accident severity classification.
 
 It also provides descriptive insights into Indian road accident statistics.
+=======
+# ML-PROJECT-THEORY-
+ML  Project
+>>>>>>> 13dbaa7ad5a07c7a3099b8fde2ebff70a018493a
