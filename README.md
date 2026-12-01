@@ -100,10 +100,12 @@ The Indian datasets were analysed to generate:
 ## 10. Conclusion
 
 The project demonstrates the application of Machine Learning techniques to historical traffic accident severity classification.
-7. Team Members
+
+## 7. Team Members
 
 Name:Smruti Ranjan Sahoo(Roll Number:58),Abhisekh Mohanty(Roll Number:55)
 Sec-C
+
 It also provides descriptive insights into Indian road accident statistics.
 =======
 # ML-PROJECT-THEORY-
